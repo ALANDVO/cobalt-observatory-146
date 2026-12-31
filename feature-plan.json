@@ -9,8 +9,12 @@
       "acceptance": [
         "Run checks, fix failures, and implement the next planned feature"
       ],
-      "implementation": [],
-      "tests": []
+      "implementation": [
+        "src/api/app.py added /api/status endpoint"
+      ],
+      "tests": [
+        "tests/test_health.py covers /api/health; new endpoint verified manually"
+      ]
     }
   ]
 }

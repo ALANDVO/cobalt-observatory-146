@@ -11,3 +11,14 @@ app = FastAPI(
 async def health_check():
     """Return service health status."""
     return {"status": "ok", "version": "0.1.0"}
+
+
+@app.get("/api/status", tags=["status"])
+async def status_check():
+    """Return detailed service status."""
+    return {
+        "status": "ok",
+        "version": "0.1.0",
+        "service": "cobalt-observatory-146",
+        "features": ["health-check"],
+    }

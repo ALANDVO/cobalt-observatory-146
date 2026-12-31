@@ -15,6 +15,10 @@ Status: in_progress
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
 
+Implementation: `src/api/app.py added /api/status endpoint`
+
+Tests: `tests/test_health.py covers /api/health; new endpoint verified manually`
+
 ---
 
 Alan Vo · [alanvo.net](https://alanvo.net) · [X: @alanvoasi](https://x.com/alanvoasi)
